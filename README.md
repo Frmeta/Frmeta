@@ -39,7 +39,7 @@ Also GDScript and Raylib.
     <td>
       <h4><a href="https://redorange.itch.io/waste-crusher">Waste Crusher</a></h4>
       <p><sub>Godot · Team lead, puzzle design and art · Team of 5</sub></p>
-      <p>A puzzle game about fitting waste into a landfill, with a hydraulic press, a cutter and an incinerator to reshape it. Made in 72 hours for BGDJam 2026, then <b>selected for <a href="https://jampack.org/games/waste-crusher/">Jampack</a></b>, a charity gaming platform.</p>
+      <p>A puzzle game about fitting waste into a landfill, with a hydraulic press, a cutter and an incinerator to reshape it. Made in 72 hours for BGDJam 2026, then <b>selected for <a href="https://jampack.org/games/waste-crusher/">Jampack</a></b>, a charity gaming platform (same version as the free one on itch.io).</p>
       <p><a href="https://redorange.itch.io/waste-crusher">Play</a> · <a href="https://frmeta.github.io/project/2026-03-22-waste-crusher/">How it was made</a> · <a href="https://github.com/Frmeta/waste-crusher-level-editor">Level editor code</a></p>
     </td>
   </tr>
@@ -48,17 +48,8 @@ Also GDScript and Raylib.
     <td>
       <h4><a href="https://viscasa.itch.io/sukebat">Sukebat!</a></h4>
       <p><sub>Godot · Game design · Team of 10</sub></p>
-      <p>A top-down action roguelite where you beat enemies by knocking everything around you, including your own head. <b>4th place at Gameseed 2026</b>.</p>
+      <p>A top-down action roguelite where you beat enemies by knocking everything around you, including your own head. <b>4th place out of 195 games at Gameseed 2026</b>.</p>
       <p><a href="https://viscasa.itch.io/sukebat">Play</a> · <a href="https://www.youtube.com/watch?v=-0NN4uXxKq4">Watch the video</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="35%"><a href="https://redorange.itch.io/synthetica"><img src="./assets/synthetica.jpg" width="240" alt="Synthetica cover art"></a></td>
-    <td>
-      <h4><a href="https://redorange.itch.io/synthetica">Synthetica</a></h4>
-      <p><sub>Godot · Solo</sub></p>
-      <p>A side-scrolling shooter set in procedurally generated caves, made in one week. <b>Top 40 at Gimersia Game Jam 2025</b>.</p>
-      <p><a href="https://redorange.itch.io/synthetica">Play</a> · <a href="https://frmeta.github.io/project/2025-12-20-synthetica/">Level generation demo</a></p>
     </td>
   </tr>
   <tr>
@@ -66,8 +57,17 @@ Also GDScript and Raylib.
     <td>
       <h4><a href="https://redorange.itch.io/doni-mas">Doni's Adventure with MAS</a></h4>
       <p><sub>Godot, Blender · Team lead, game design and programming · Team of 3</sub></p>
-      <p>A 3D platformer about documenting the plants and animals of Indonesia, ending in a large boss fight. <b>National top 20 at Gemastik 2024</b>.</p>
+      <p>A 3D platformer about documenting the plants and animals of Indonesia, ending in a large boss fight. <b>National top 20 of 206 teams at Gemastik 2024</b>.</p>
       <p><a href="https://redorange.itch.io/doni-mas">Play</a> · <a href="https://frmeta.github.io/project/2024-09-22-doni-mas/">Read more</a> · <a href="https://github.com/Frmeta/gemastik-2024">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%"><a href="https://redorange.itch.io/doni-adventure"><img src="./assets/doni-adventure.jpg" width="240" alt="Doni's Adventure cover art"></a></td>
+    <td>
+      <h4><a href="https://redorange.itch.io/doni-adventure">Doni's Adventure</a></h4>
+      <p><sub>Godot, Krita · Solo</sub></p>
+      <p>A turn-based card game roguelike with a chess-like twist, where every level is randomly generated. Made for an individual game jam in a Game Development course.</p>
+      <p><a href="https://redorange.itch.io/doni-adventure">Play</a> · <a href="https://frmeta.github.io/project/2024-03-13-doni-adventure/">Read more</a> · <a href="https://github.com/Frmeta/doni-adventure">Code</a></p>
     </td>
   </tr>
 </table>
